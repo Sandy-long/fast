@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>轻断食指南</title>
+<style>
+  body {
+    font-family: "Microsoft YaHei", sans-serif;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px 40px;
+    line-height: 1.6;
+    background: #fff8f0;
+    color: #5a3e1b;
+  }
+  h1 {
+    text-align: left;
+    color: #d2691e;
+    margin-bottom: 0.5rem;
+  }
+  h2 {
+    color: #d2691e;
+    padding-left: 10px;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff3e6;
+    box-shadow: 0 0 8px #f0c59d;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  thead {
+    background: #f4a261;
+    color: #fff;
+  }
+  th, td {
+    border: 1px solid #f0c59d;
+    padding: 10px 12px;
+    vertical-align: top;
+  }
+  th {
+    text-align: left;
+    font-weight: 600;
+  }
+  td {
+    font-size: 0.95em;
+    color: #5a3e1b;
+  }
+  tbody tr:hover {
+    background-color: #ffe5cc;
+  }
+  .intro {
+    background: #fff3e6;
+    border-left: 5px solid #f4a261;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+    color: #6b4b2a;
+  }
+  .emoji {
+    font-size: 1.3em;
+    margin-right: 6px;
+  }
+  ul {
+    padding-left: 18px;
+    margin: 0;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 10px;
+      max-width: 100%;
+    }
+    table, thead, tbody, th, td, tr {
+      display: block;
+    }
+    thead tr {
+      display: none;
+    }
+    tr {
+      margin-bottom: 1.2rem;
+      background: #fff3e6;
+      border-radius: 8px;
+      box-shadow: 0 0 5px #f0c59d;
+      padding: 10px;
+    }
+    td {
+      border: none;
+      padding-left: 50%;
+      position: relative;
+      font-size: 0.9em;
+    }
+    td::before {
+      position: absolute;
+      left: 12px;
+      top: 10px;
+      width: 45%;
+      white-space: nowrap;
+      font-weight: 600;
+      color: #d2691e;
+      content: attr(data-label);
+    }
+    .intro {
+      font-size: 1em;
+      padding: 12px 15px;
+    }
+  }
+  h1, h2 {
+    font-size: 1.8rem; 
+    color: #333;
+    padding-left: 20px;
+  }
+  h1 {
+    position: relative;
+  }
+  .full-line {
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    border: none;
+    border-top: 2px solid #ccc;
+  }
+</style>
+</head>
+<body>
+<header style="position: relative; padding-bottom: 12px; margin-bottom: 30px; text-align: center;">
+  <h0 style="font-size: 2.4em; color: #b35300; font-weight: 700; position: relative; z-index: 2; display: inline-block; background: rgba(255, 248, 240, 0.3); padding: 0 12px;">
+    轻断食（间歇性禁食）指南
+  </h0>
+  <div style="
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: #f4a261;
+    z-index: 1;
+  "></div>
+</header>
+
+<h1>🔥 轻断食的益处</h1>
+<div class="intro">
+有拜拜肉？肚子能捏出一坨肥膏？半夜醒来再也睡不安稳？头疼？医生说你胰岛素抵抗了？
+<br />可能身体毒素太多了，怎样排？
+</div>
+<table>
+  <thead>
+    <tr>
+      <th>益处</th>
+      <th>说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-label="益处">减脂</td><td data-label="说明">胰岛素水平降低，身体优先燃烧脂肪供能；促进脂肪分解，尤其腹部脂肪</td></tr>
+    <tr><td data-label="益处">省时间</td><td data-label="说明">减少进食频次，简化饮食安排，节省备餐和用餐时间</td></tr>
+    <tr><td data-label="益处">提高生产力</td><td data-label="说明">适度饥饿感提升专注力与精力，有助于高效工作或学习</td></tr>
+    <tr><td data-label="益处">延缓衰老，减少氧化应激</td><td data-label="说明">断食期间启动细胞自噬，有助于预防慢性病、抗衰老（通常16小时以上开始）</td></tr>
+    <tr><td data-label="益处">改善大脑功能</td><td data-label="说明">促进脑源性神经营养因子（BDNF）分泌，提升记忆力与认知能力</td></tr>
+    <tr><td data-label="益处">增加基础代谢率</td><td data-label="说明">断食刺激生长激素分泌，有助于维持肌肉量并提升燃脂效率</td></tr>
+    <tr><td data-label="益处">提高胰岛素敏感性与血糖控制</td><td data-label="说明">减少胰岛素波动，改善血糖调控，预防糖尿病等代谢疾病</td></tr>
+    <tr><td data-label="益处">有助锻炼肌肉</td><td data-label="说明">配合合理进食，断食可保护肌肉，尤其在高蛋白饮食支持下</td></tr>
+    <tr><td data-label="益处">促进肠道健康</td><td data-label="说明">给消化系统休息时间，有助于肠道菌群平衡和功能恢复</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 基本原则</h2>
+<div class="intro">
+  不是吃得少，而是吃得对。<br />
+  断食期间严格禁食，进食窗口内营养充足、搭配合理。
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>🧩 项目分类</th>
+      <th>📖 内容说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-label="项目分类"><span class="emoji">⏰</span>进食安排</td><td data-label="内容说明">
+      常见方案：<br />
+      • <strong>16:8</strong>：每天禁食16小时，进食窗口8小时（如中午12点~晚8点）<br />
+      • <strong>5:2</strong>：每周5天正常吃，2天轻断食（女性约500大卡，男性约600大卡）<br />
+      • <strong>隔日断食</strong>：一天正常吃，一天仅少量进食或完全禁食<br />
+      断食期间可喝水、黑咖啡、无糖茶
+    </td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🍽️</span>进食窗口营养组成</td><td data-label="内容说明">
+      <ul>
+        <li>🥩 优质蛋白：鸡蛋、鸡胸肉、鱼虾、豆腐等</li>
+        <li>🥦 蔬菜纤维：深色绿叶菜、西兰花、胡萝卜等</li>
+        <li>🍚 复合碳水（适量）：糙米、红薯、藜麦等</li>
+        <li>🥑 健康脂肪：牛油果、橄榄油、坚果、蛋黄等</li>
+        <li>💊 必要补充：维生素、矿物质、电解质（钠/钾/镁）</li>
+      </ul>
+    </td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🥚</span>营养均衡优先</td><td data-label="内容说明">进食期间注重蛋白质、纤维、健康脂肪与微量营养素摄入，不暴食</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">💧</span>补充水分与电解质</td><td data-label="内容说明">断食与进食期间都要多喝水，适量补充电解质，预防头晕乏力</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">❌</span>非暴饮暴食</td><td data-label="内容说明">进食窗口内控制总热量，避免高糖高油高加工食品，防止代谢紊乱</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🏃‍♀️</span>运动安排</td><td data-label="内容说明">轻断食期间可进行轻度活动（如散步、拉伸）<br />力量训练或有氧建议放在进食窗口内或前后</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">👤</span>适合人群</td><td data-label="内容说明">亚健康人群：超重/肥胖、血脂异常、血糖偏高、易疲劳、睡眠不佳者</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">⚠️</span>不适合人群</td><td data-label="内容说明">儿童、青少年<br />孕妇、哺乳期女性<br />糖尿病患者、低血糖患者<br />有进食障碍、厌食/暴食倾向者<br />严重营养不良、消瘦者<br />有精神疾病史者</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">📝</span>注意事项</td><td data-label="内容说明">断食方案应循序渐进，初次尝试可从12:12开始；如有不适请及时调整</td></tr>
+  </tbody>
+</table>
+
+<h2>🧬 长期断食或蛋白质不足的影响及补充建议</h2>
+<div class="intro">
+  长期断食或蛋白质摄入不足可能导致肌肉流失、代谢下降、免疫力减弱、疲劳、脱发等问题。<br />
+  建议通过以下方式保证营养：
+</div>
+<table>
+  <thead>
+    <tr>
+      <th>方案</th>
+      <th>具体表现</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-label="方案">进食窗口吃足高蛋白食物</td><td data-label="具体表现">优先选择肉、蛋、鱼、豆类等优质蛋白</td></tr>
+    <tr><td data-label="方案">适当补充蛋白粉</td><td data-label="具体表现">快速补充20~40g优质蛋白，防止肌肉流失</td></tr>
+    <tr><td data-label="方案">调整为更灵活断食模式</td><td data-label="具体表现">如16:8或14:10，更适合初学者或蛋白质需求高人群</td></tr>
+    <tr><td data-label="方案">搭配高蛋白零食或加餐</td><td data-label="具体表现">如希腊酸奶、煮蛋、蛋白棒等，不打破断食原则</td></tr>
+  </tbody>
+</table>
+
+<h2>🥩 常见高蛋白天然食物清单</h2>
+<table>
+  <thead>
+    <tr>
+      <th>食物</th>
+      <th>每100克蛋白质含量（约）</th>
+      <th>其他特点</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-label="食物">虾皮</td><td data-label="蛋白含量">50g</td><td data-label="特点">低脂肪，高钙，高蛋白</td></tr>
+    <tr><td data-label="食物">腐竹（干）</td><td data-label="蛋白含量">45g</td><td data-label="特点">植物蛋白，适合素食者</td></tr>
+    <tr><td data-label="食物">黄豆（生）</td><td data-label="蛋白含量">36g</td><td data-label="特点">植物蛋白之王，含丰富异黄酮与不饱和脂肪酸</td></tr>
+    <tr><td data-label="食物">黑豆（生）</td><td data-label="蛋白含量">35g</td><td data-label="特点">富含花青素与抗氧化成分</td></tr>
+    <tr><td data-label="食物">奶酪（低脂干酪）</td><td data-label="蛋白含量">25g</td><td data-label="特点">高钙，易消化</td></tr>
+    <tr><td data-label="食物">鸡胸肉（去皮）</td><td data-label="蛋白含量">23g</td><td data-label="特点">低脂高蛋白，性价比高</td></tr>
+    <tr><td data-label="食物">金枪鱼（罐头）</td><td data-label="蛋白含量">23g</td><td data-label="特点">高蛋白，方便食用</td></tr>
+    <tr><td data-label="食物">牛肉（瘦）</td><td data-label="蛋白含量">21g</td><td data-label="特点">富含铁，有助于补血</td></tr>
+    <tr><td data-label="食物">三文鱼</td><td data-label="蛋白含量">20g</td><td data-label="特点">高蛋白，富含Omega-3</td></tr>
+    <tr><td data-label="食物">虾仁</td><td data-label="蛋白含量">18g</td><td data-label="特点">低脂高蛋白</td></tr>
+    <tr><td data-label="食物">鸡蛋</td><td data-label="蛋白含量">13g（含蛋黄）</td><td data-label="特点">含全部必需氨基酸，营养全面</td></tr>
+    <tr><td data-label="食物">豆腐（老）</td><td data-label="蛋白含量">15g</td><td data-label="特点">植物蛋白，适合素食者</td></tr>
+    <tr><td data-label="食物">豆腐（嫩）</td><td data-label="蛋白含量">8g</td><td data-label="特点">柔软易消化，植物蛋白来源</td></tr>
+    <tr><td data-label="食物">花生（干）</td><td data-label="蛋白含量">25g</td><td data-label="特点">高脂高蛋白，适量食用</td></tr>
+    <tr><td data-label="食物">杏仁</td><td data-label="蛋白含量">21g</td><td data-label="特点">营养丰富，但热量较高</td></tr>
+  </tbody>
+</table>
+</body>
+</html>
